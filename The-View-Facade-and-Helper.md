@@ -42,7 +42,8 @@ Calling `via()` again replaces the active adapter. It throws a
 
 ```php
 View::via(PurePHPAdapter::class);
-// ViewAdapterException: PurePHPAdapter needs a $viewDir argument — pass an instance.
+// ViewAdapterException: The adapter "…PurePHPAdapter" cannot be created without
+// constructor arguments; pass a configured instance to View::via() instead.
 ```
 
 ### Forwarded calls
@@ -101,8 +102,11 @@ directly in that case.
 ## State and reuse
 
 `render()` clears the queued views and merged data once it finishes — **even if
-a view throws** — so the same adapter instance can be reused for independent
-renders without state leaking between them:
+a view throws while rendering** — so the same adapter instance can be reused for
+independent renders without state leaking between them. (The Pure PHP adapter
+resolves view files before it starts rendering; if a file is not found or
+resolves outside the view directory, it throws before that reset and the
+queued views and data stay in place.)
 
 ```php
 echo view('a', ['x' => 1]);   // renders 'a' with x = 1

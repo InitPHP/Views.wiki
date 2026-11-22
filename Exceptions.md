@@ -9,11 +9,13 @@ package can raise.
 
 ```
 Throwable
-├── RuntimeException
-│   └── ViewException                 implements ViewExceptionInterface
-│       └── ViewAdapterException
-└── InvalidArgumentException
-    └── ViewInvalidArgumentException  implements ViewExceptionInterface
+└── Exception
+    ├── RuntimeException
+    │   └── ViewException                 implements ViewExceptionInterface
+    │       └── ViewAdapterException
+    └── LogicException
+        └── InvalidArgumentException
+            └── ViewInvalidArgumentException  implements ViewExceptionInterface
 ```
 
 | Exception | Extends | Thrown when |

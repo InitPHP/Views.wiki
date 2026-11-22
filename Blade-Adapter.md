@@ -10,7 +10,8 @@ Laravel application** — it bootstraps a minimal Illuminate container for you.
 composer require illuminate/view
 ```
 
-`illuminate/view` `^9.0`, `^10.0` and `^11.0` are supported.
+The package's test suite runs against `illuminate/view` `^9.0`, `^10.0` and
+`^11.0`.
 
 ## Construction
 
@@ -156,7 +157,7 @@ When you don't pass your own container, the adapter:
 3. sets itself as the **global** container instance — Blade's engine factories
    resolve their dependencies from it.
 
-To support `illuminate/view` 9 through 11 outside Laravel, the adapter ships two
+To run `illuminate/view` 9 through 11 outside Laravel, the adapter ships two
 small internal helpers: a container subclass that provides the `terminating()`
 shutdown hook the service provider expects, and a tiny configuration object the
 provider reads from. Both are implementation details, not part of the public

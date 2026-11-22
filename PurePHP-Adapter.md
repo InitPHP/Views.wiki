@@ -100,7 +100,8 @@ escape it (for example via `..`) throws a [`ViewException`](Exceptions) instead
 of reading the file:
 
 ```php
-view('../../etc/passwd');   // ViewException — resolves outside the view directory
+view('../../etc/passwd');   // ViewException — not found, or (if the file exists)
+                            // resolves outside the view directory
 ```
 
 This is a safety net. View names should still be treated as developer-controlled

@@ -8,19 +8,23 @@
 
 | Requirement | Notes |
 | --- | --- |
-| **PHP `>= 8.0`** | The code uses `declare(strict_types=1)`, `mixed`, union and `static` return types. |
+| **PHP `>= 8.2`** | The code uses `declare(strict_types=1)`, `mixed`, union and `static` return types. |
 | Composer | For installation and autoloading. |
 
 ### Per-adapter engines
 
-| Adapter | Engine package | Versions |
+| Adapter | Engine package | Tested versions |
 | --- | --- | --- |
 | [Pure PHP](PurePHP-Adapter) | none — PHP core only | — |
 | [Blade](Blade-Adapter) | [`illuminate/view`](https://packagist.org/packages/illuminate/view) | `^9.0` · `^10.0` · `^11.0` |
 | [Twig](Twig-Adapter) | [`twig/twig`](https://packagist.org/packages/twig/twig) | `^3.0` |
 
+> The package's own test suite runs against these engine versions (they are
+> its `require-dev` ranges); `initphp/views` itself only suggests the engine
+> packages and does not constrain them.
+>
 > You only need the engine for the adapter you actually use. The Pure PHP
-> adapter works on any PHP 8 install with no extra setup.
+> adapter works on any supported PHP install with no extra setup.
 
 ## Install
 

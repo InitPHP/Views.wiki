@@ -1,7 +1,7 @@
 # InitPHP Views — Wiki
 
 Welcome to the official documentation for **`initphp/views`** — a small,
-adapter-based view rendering layer for **PHP 8.0+**. Your application talks to
+adapter-based view rendering layer for **PHP 8.2+**. Your application talks to
 one tiny interface; an adapter turns queued view names plus data into a string.
 Render with plain PHP, [Blade](https://laravel.com/docs/blade) or
 [Twig](https://twig.symfony.com/) and switch engines without touching your call
@@ -88,12 +88,12 @@ your code is unchanged.
 | `view('home.php')` _(Pure PHP)_ | same as `'home'` — the `.php` is not doubled |
 | `view('dashboard/index')` _(Pure PHP)_ | `views/dashboard/index.php` |
 | `view('missing')` _(Pure PHP)_ | throws [`ViewException`](Exceptions) — file not found |
-| `view('../secret')` _(Pure PHP)_ | throws [`ViewException`](Exceptions) — outside the view directory |
+| `view('../secret')` _(Pure PHP)_ | throws [`ViewException`](Exceptions) — not found, or outside the view directory |
 
 ## Package metadata
 
 - **License**: MIT
-- **Minimum PHP**: 8.0
+- **Minimum PHP**: 8.2
 - **Runtime dependencies**: none (core); an engine per adapter you use
 - **Packagist**: [`initphp/views`](https://packagist.org/packages/initphp/views)
 - **Source**: [github.com/InitPHP/Views](https://github.com/InitPHP/Views)

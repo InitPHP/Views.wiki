@@ -9,7 +9,7 @@
 composer require twig/twig
 ```
 
-`twig/twig` `^3.0` is supported.
+The package's test suite runs against `twig/twig` `^3.0`.
 
 ## Construction
 
