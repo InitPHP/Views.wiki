@@ -16,7 +16,7 @@
 | Adapter | Engine package | Tested versions |
 | --- | --- | --- |
 | [Pure PHP](PurePHP-Adapter) | none — PHP core only | — |
-| [Blade](Blade-Adapter) | [`illuminate/view`](https://packagist.org/packages/illuminate/view) | `^9.0` · `^10.0` · `^11.0` |
+| [Blade](Blade-Adapter) | [`illuminate/view`](https://packagist.org/packages/illuminate/view) | `^9.0` – `^13.0` (CI runs 9, 12 and 13) |
 | [Twig](Twig-Adapter) | [`twig/twig`](https://packagist.org/packages/twig/twig) | `^3.0` |
 
 > The package's own test suite runs against these engine versions (they are
